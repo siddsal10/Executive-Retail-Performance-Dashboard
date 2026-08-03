@@ -129,4 +129,4 @@ Executive-Retail-Performance-Dashboard
 
 **Siddhi Salunkhe**
 
-B.Tech Information Technology
+B.Tech CSE Data Science
