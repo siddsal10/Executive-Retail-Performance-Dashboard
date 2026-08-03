@@ -12,7 +12,7 @@ The objective is to help business stakeholders make informed decisions through i
 
 > Add the dashboard screenshot here after uploading to GitHub.
 
-![Dashboard](Images/dashboard_preview.png)
+![Dashboard](Images/Dashboard_preview.png)
 
 ---
 
