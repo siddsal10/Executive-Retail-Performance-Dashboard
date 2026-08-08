@@ -12,7 +12,7 @@ The objective is to help business stakeholders make informed decisions through i
 
 > Add the dashboard screenshot here after uploading to GitHub.
 
-![Dashboard](Images/Dashboard_preview.png)
+![Dashboard](Images/newdash.png)
 
 ---
 
@@ -63,11 +63,11 @@ The dataset contains retail transaction information including:
 
 ### Visualizations
 
-- Sales by Category
+- Sales by Category – Pie Chart
 - Profit by Category
-- Sales by Region
-- Profit by Segment
-- Discount vs Profit
+- Sales by Region – Vertical Bar Chart
+- Profit by Segment – Vertical Bar Chart
+- Discount vs Profit – Scatter Plot
 - Sales by Ship Mode
 
 ### Interactive Features
